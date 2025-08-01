@@ -1,0 +1,177 @@
+{
+  "web-user": {
+    "user_id": "web-user",
+    "messages": [
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754066996.511881,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Delhi** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.8°C\n☁️ **Weather:** Broken Clouds\n💧 **Humidity:** 77%\n💨 **Wind:** 13.4 km/h\n🌡️ **Feels Like:** 33.5°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 10:19 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754066998.3701427,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "test responsive design",
+        "timestamp": 1754067174.0064578,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: test responsive design**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: test responsive design**\n\n💡 **Executive Summary:**\nResponsive design testing involves checking a website's layout across various devices. Use tools like BrowserStack or responsivetesttool.com for accurate device-specific testing. BrowserStack offers live testing on real devices.\n\n📊 **Key Information Sources:**\n\n🔗 **Additional Resources:**\n1. **Responsive Website Test - Pastel**\n   📝 Responsive Website Test. Test your website across mobile, tablet, and desktop breakpoints. Switch to a larger device to try this out. Preview website.\n   🔗 **[Visit Source](https://usepastel.com/responsive-website-test)**\n\n2. **Basics of Responsive Design Testing | BrowserStack**\n   📝 This post covers the evolution of responsive design, the basic components that make it work, and a guide to creating and testing responsive web applic...\n   🔗 **[Visit Source](https://www.browserstack.com/responsive-design)**\n\n3. **Website Responsive Testing Tool**\n   📝 Check your website at differen\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754067179.2540681,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of sultanpur",
+        "timestamp": 1754067239.117937,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Sultanpur** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.2°C\n☁️ **Weather:** Scattered Clouds\n💧 **Humidity:** 76%\n💨 **Wind:** 13.5 km/h\n🌡️ **Feels Like:** 32.1°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 10:24 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754067241.0137935,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather odf delhi",
+        "timestamp": 1754068045.483107,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: weather odf delhi**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: weather odf delhi**\n\n💡 **Executive Summary:**\nDelhi in August typically has high temperatures, averaging around 34°C, with heavy rainfall and frequent humidity. August is generally not ideal for visiting due to the weather.\n\n📊 **Key Information Sources:**\n\n🔗 **Additional Resources:**\n1. **Weather in delhi**\n   📝 {'location': {'name': 'Delhi', 'region': 'Ontario', 'country': 'Canada', 'lat': 42.85, 'lon': -80.5, 'tz_id': 'America/Toronto', 'localtime_epoch': 17...\n   🔗 **[Visit Source](https://www.weatherapi.com/)**\n\n2. **New Delhi Weather Forecast 1 Aug 2025 - Times of India**\n   📝 Today's Weather in New Delhi: In New Delhi today, the weather is expected to be Mist with a maximum temperature of 32°C and a minimum of 27°C. Sunrise...\n   🔗 **[Visit Source](https://timesofindia.indiatimes.com/weather/new-delhi-weather-forecast-today/110011)**\n\n3. **Weather in Delhi in August 2025 - Detailed Forecast**\n   📝 Weather in Delhi in August 2025 - Detailed Forecast Weat\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754068056.1268795,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754068069.3842914,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Delhi** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.8°C\n☁️ **Weather:** Broken Clouds\n💧 **Humidity:** 82%\n💨 **Wind:** 13.4 km/h\n🌡️ **Feels Like:** 34.5°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n💧 **High Humidity:** May feel warmer than actual temperature\n   🧊 Stay cool | 💧 Drink more water | 🏠 Use air conditioning\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 10:37 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754068071.2405117,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of greater noida",
+        "timestamp": 1754068100.0329165,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Greater Noida** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.7°C\n☁️ **Weather:** Broken Clouds\n💧 **Humidity:** 82%\n💨 **Wind:** 11.5 km/h\n🌡️ **Feels Like:** 34.2°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n💧 **High Humidity:** May feel warmer than actual temperature\n   🧊 Stay cool | 💧 Drink more water | 🏠 Use air conditioning\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 10:38 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754068101.8967466,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "meaning of aryan",
+        "timestamp": 1754068777.2108293,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "📚 **Definition of 'Aryan'**\n\n🔍 **Search Results for: definition of aryan**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: definition meaning of aryan dictionary**\n\n💡 **Executive Summary:**\nAryan refers to the prehistoric Indo-Iranian peoples and their language, but it was also misused in Nazi ideology to describe a Caucasian of non-Jewish descent. The term is now largely considered offensive.\n\n📊 **Key Information Sources:**\n\n📚 **Reference Information:**\n1. **ARYAN Definition & Meaning | Dictionary.com**\n   📝 (formerly) Indo-Iranian. Aryan. / ˈɛərɪən /. noun. (in Nazi ideology) a Caucasian of non-Jewish descent, esp of the Nordic type.\n   🔗 **[Visit Source](https://www.dictionary.com/browse/aryan)**\n\n2. **Aryan - Definition, Meaning & Synonyms - Vocabulary.com**\n   📝 /ˈɛriən/ Other forms: Aryans. Definitions of Aryan. noun. a member of the prehistoric people who spoke Proto-Indo European.\n   🔗 **[Visit Source](https://www.vocabulary.com/dictionary/Aryan)**\n\n\n\n💼 **Professional Insights:**\n• **Definition Search:** This is a conceptual inquiry\n• **Source Quality:** Academic and offi\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*\n\n📊 **Source:** Web Search Analysis (API unavailable)",
+        "timestamp": 1754068786.0569015,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "Benefits of working out",
+        "timestamp": 1754068834.9761224,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: Benefits of working out**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: benefits of working out**\n\n💡 **Executive Summary:**\nWorking out improves mental health, boosts physical fitness, and reduces risks of chronic diseases.\n\n📊 **Key Information Sources:**\n\n🔗 **Additional Resources:**\n1. **Benefits of Physical Activity - CDC**\n   📝 Regular physical activity can help keep your thinking, learning, and judgment skills sharp as you age. It can also reduce your risk of depression and ...\n   🔗 **[Visit Source](https://www.cdc.gov/physical-activity-basics/benefits/index.html)**\n\n2. **Exercise: The Top 10 Benefits of Regular Physical Activity - Healthline**\n   📝 Aerobic exercise boosts your cardiovascular system and improves lung health, which may help with energy levels. Exercise can help skin health Exercise...\n   🔗 **[Visit Source](https://www.healthline.com/nutrition/10-benefits-of-exercise)**\n\n3. **Importance of Exercise: Benefits & Recommended Types**\n   📝 Mastitis: What to do when your breasts are painfully inflamed How — and why —\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754068840.1067588,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754069433.9411893,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Delhi** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.8°C\n☁️ **Weather:** Broken Clouds\n💧 **Humidity:** 82%\n💨 **Wind:** 13.4 km/h\n🌡️ **Feels Like:** 34.5°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n💧 **High Humidity:** May feel warmer than actual temperature\n   🧊 Stay cool | 💧 Drink more water | 🏠 Use air conditioning\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 11:00 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754069435.9095,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754070723.0738373,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Delhi** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.4°C\n☁️ **Weather:** Scattered Clouds\n💧 **Humidity:** 77%\n💨 **Wind:** 0.8 km/h\n🌡️ **Feels Like:** 32.7°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 11:22 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754070724.9464781,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "my sheet data",
+        "timestamp": 1754070741.624646,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "📊 **Google Sheets Data**\n\n| NAME | EMAIL | DEPARTMENT | PHONE | STATUS |\n|---|---|---|---|---|\n| Shreyansh | vaishalisinghsln@gmail.com | Engineering | 555-0123 | Active |\n| Bindu | mbindu2909@gmail.com | Marketing | 555-0456 | Active |\n| Shail | vaishaleesingh0308@gmail.com | HR | 555-0789 | Inactive |\n| Vaishali | vaishalee.singh@s.amity.edu | Sales | 555-0345 | Active |\n| David | david@co.com | Finance | 555-0921 | Active |\n| Priya | priya@co.com | Engineering | 555-0678 | Active |\n| Amit | amit@co.com | IT | 555-0109 | Inactive |\n| Rachel | rachel@co.com | Operations | 555-0842 | Active |\n| Vaishalee | vaishalisinghsln5@gmail.com | IT | 6394531994 | Active |\n| Aditya | adityasingh3210@gmail.com | IT | 6394531994 | Active |\n",
+        "timestamp": 1754070744.441347,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "send mail to aditya seeling leave",
+        "timestamp": 1754070767.15343,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "📧 **Email Sent Successfully!**\n\n**To:** adityasingh3210@gmail.com\n**Subject:** Sick Leave Request\n**Message ID:** smtp_-325752973240252843\n",
+        "timestamp": 1754070772.3340318,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754072555.1237574,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☁️ **🌍 Weather Report: Delhi** ☁️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.4°C\n☁️ **Weather:** Scattered Clouds\n💧 **Humidity:** 77%\n💨 **Wind:** 0.8 km/h\n🌡️ **Feels Like:** 32.7°C\n📊 **Pressure:** 1001 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 11:52 PM, August 01, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754072557.037494,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "my sheet data",
+        "timestamp": 1754072572.888867,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "📊 **Google Sheets Data**\n\n| NAME | EMAIL | DEPARTMENT | PHONE | STATUS |\n|---|---|---|---|---|\n| Shreyansh | vaishalisinghsln@gmail.com | Engineering | 555-0123 | Active |\n| Bindu | mbindu2909@gmail.com | Marketing | 555-0456 | Active |\n| Shail | vaishaleesingh0308@gmail.com | HR | 555-0789 | Inactive |\n| Vaishali | vaishalee.singh@s.amity.edu | Sales | 555-0345 | Active |\n| David | david@co.com | Finance | 555-0921 | Active |\n| Priya | priya@co.com | Engineering | 555-0678 | Active |\n| Amit | amit@co.com | IT | 555-0109 | Inactive |\n| Rachel | rachel@co.com | Operations | 555-0842 | Active |\n| Vaishalee | vaishalisinghsln5@gmail.com | IT | 6394531994 | Active |\n| Aditya | adityasingh3210@gmail.com | IT | 6394531994 | Active |\n",
+        "timestamp": 1754072575.8440638,
+        "user_id": "web-user"
+      }
+    ],
+    "created_at": 1754066996.5105052,
+    "last_updated": 1754072575.8440638
+  }
+}
