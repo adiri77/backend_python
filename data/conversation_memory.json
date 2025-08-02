@@ -169,9 +169,88 @@
         "content": "📊 **Google Sheets Data**\n\n| NAME | EMAIL | DEPARTMENT | PHONE | STATUS |\n|---|---|---|---|---|\n| Shreyansh | vaishalisinghsln@gmail.com | Engineering | 555-0123 | Active |\n| Bindu | mbindu2909@gmail.com | Marketing | 555-0456 | Active |\n| Shail | vaishaleesingh0308@gmail.com | HR | 555-0789 | Inactive |\n| Vaishali | vaishalee.singh@s.amity.edu | Sales | 555-0345 | Active |\n| David | david@co.com | Finance | 555-0921 | Active |\n| Priya | priya@co.com | Engineering | 555-0678 | Active |\n| Amit | amit@co.com | IT | 555-0109 | Inactive |\n| Rachel | rachel@co.com | Operations | 555-0842 | Active |\n| Vaishalee | vaishalisinghsln5@gmail.com | IT | 6394531994 | Active |\n| Aditya | adityasingh3210@gmail.com | IT | 6394531994 | Active |\n",
         "timestamp": 1754072575.8440638,
         "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "hlo",
+        "timestamp": 1754101829.9443882,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: hlo**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: hlo**\n\n💡 **Executive Summary:**\nA helicopter landing officer (HLO) is responsible for safely managing helicopter landings and takeoffs at offshore facilities. HLOs coordinate operations and ensure safety protocols. Training courses exist for this role.\n\n📊 **Key Information Sources:**\n\n📚 **Reference Information:**\n1. **Helicopter landing officer - Wikipedia**\n   📝 The helicopter landing officer, also known as HLO, is a person on an offshore facility responsible for landing incoming helicopters safely.\n   🔗 **[Visit Source](https://en.wikipedia.org/wiki/Helicopter_landing_officer)**\n\n\n\n💼 **Professional Insights:**\n• **General Information:** This is a general knowledge search\n• **Source Evaluation:** Consider the credibility of information sources\n• **Timeliness:** Check the date of information for relevance\n\n🔍 **Next Steps:**\n• Click the provided links for detailed information\n• Verify information across multiple sources\n• Check for the most recent updates on o\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754101836.0985322,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of delhi",
+        "timestamp": 1754101849.0256581,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "☀️ **🌍 Weather Report: Delhi** ☀️\n\n📊 **📈 Current Conditions:**\n🌡️ **Temperature:** 28.6°C\n☁️ **Weather:** Clear Sky\n💧 **Humidity:** 83%\n💨 **Wind:** 6.9 km/h\n🌡️ **Feels Like:** 34.1°C\n📊 **Pressure:** 1002 hPa\n\n💼 **🎯 Weather Insights & Recommendations:**\n☀️ **Warm Weather:** Perfect for outdoor activities\n   🚶‍♂️ Great for walking | 🏃‍♀️ Ideal for exercise | 🌳 Enjoy nature\n☀️ **Clear Skies:** Great weather for outdoor activities\n   🏃‍♀️ Perfect for running | 🚴‍♂️ Great for cycling | 🏕️ Ideal for camping\n💧 **High Humidity:** May feel warmer than actual temperature\n   🧊 Stay cool | 💧 Drink more water | 🏠 Use air conditioning\n\n💡 **Pro Tips:**\n   📱 Check weather updates regularly\n   🎒 Always be prepared for weather changes\n   🌍 Stay informed about local weather alerts\n\n🕐 **Last Updated:** 08:00 AM, August 02, 2025\n\n──────────────────────────────────────────────────\n🌤️ **Weather data provided by ModuMentor AI** 🌤️\n",
+        "timestamp": 1754101849.726284,
+        "user_id": "web-user"
+      },
+      {
+        "role": "user",
+        "content": "weather of banaras",
+        "timestamp": 1754101871.163924,
+        "user_id": "web-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: weather of banaras**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: weather banaras**\n\n💡 **Executive Summary:**\nAs of August 2, 2025, Varanasi, India, is experiencing cloudy weather with a temperature of around 29.8°C (85.7°F). Winds are from the west-southwest at 8.3 mph (13.3 kph). The humidity is 69%.\n\n📊 **Key Information Sources:**\n\n🔗 **Additional Resources:**\n1. **Weather in Varanasi, Uttar Pradesh, India**\n   📝 {'location': {'name': 'Varanasi', 'region': 'Uttar Pradesh', 'country': 'India', 'lat': 25.3333, 'lon': 83.0, 'tz_id': 'Asia/Kolkata', 'localtime_epoc...\n   🔗 **[Visit Source](https://www.weatherapi.com/)**\n\n2. **Varanasi Weather Conditions: Temperature | 30 Days Forecast - AQI.in**\n   📝 Current weather condition is Cloudy with real-time temperature (26°C), humidity 83%, wind 10.4km/h, pressure (1001mb), UV (0), visibility (10km) in Ut...\n   🔗 **[Visit Source](https://www.aqi.in/weather/us/india/uttar-pradesh/varanasi)**\n\n3. **Varanasi, Uttar Pradesh, India 14 day weather forecast**\n   📝 2 Week Extended Forecast \n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754101882.516483,
+        "user_id": "web-user"
       }
     ],
     "created_at": 1754066996.5105052,
-    "last_updated": 1754072575.8440638
+    "last_updated": 1754101882.5164878
+  },
+  "test-user": {
+    "user_id": "test-user",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Hello, this is a test message",
+        "timestamp": 1754100975.6290739,
+        "user_id": "test-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: Hello, this is a test message**\n\n💡 **Quick Answer:**\n1. **Text scams: Why you shouldn't answer 'Hi, How Are ... - Bitdefender**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: hello, this test message**\n\n💡 **Executive Summary:**\nRandom \"Hello\" text messages are often phishing scams. Responding can reveal your phone number is active for further scams. Ignore these messages.\n\n📊 **Key Information Sources:**\n\n📰 **Recent News & Updates:**\n1. **Text scams: Why you shouldn't answer 'Hi, How Are ... - Bitdefender**\n   📝 Responding to an unsolicited text message tells scammers that your phone number is active, allowing them to target you with scams and phishing attempt...\n   🔗 **[Visit Source](https://www.bitdefender.com/en-us/blog/hotforsecurity/hi-how-are-you-text-message-scams)**\n\n\n\n💼 **Professional Insights:**\n• **General Information:** This is a general knowledge search\n• **Source Evaluation:** Consider the credibility of information sources\n• **Timeliness:** Check the date of information for relevance\n\n🔍 **Next Steps:**\n• Click the provided links for detailed information\n• Verify information across multiple sources\n• Check for the mos\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754100983.176924,
+        "user_id": "test-user"
+      },
+      {
+        "role": "user",
+        "content": "Hello, this is a test message",
+        "timestamp": 1754101011.271727,
+        "user_id": "test-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Analyzed web search results**\n\nHello!  You sent a test message: \"Hello, this is a test message\".  While this message itself is innocuous,  my search indicates that unsolicited \"Hello\" text messages are frequently the first step in phishing scams.\n\nThe key takeaway is this:  **Don't respond to unsolicited \"Hello\" texts unless you know the sender.**  Responding confirms your number is active and could lead to further scams or unwanted communication.\n\nMy search results (sourced from Bitdefender and other sources) highlight that scammers use these initial greetings to gauge whether your number is active before sending more targeted and potentially harmful messages.  They might try to trick you into clicking malicious links, sharing personal information, or installing malware.\n\nTherefore, if you received this \"Hello\" text unexpectedly, the safest course of action is to simply ignore it.  Do not reply.\n\nTo summarize: Your test message, while harmless in itself, highlighted a common phishing tactic.  Staying vigilant and avoiding responses to unknown numbers is crucial in protecting your online security. 😊",
+        "timestamp": 1754101014.535868,
+        "user_id": "test-user"
+      },
+      {
+        "role": "user",
+        "content": "Hello from Node.js test",
+        "timestamp": 1754101014.576858,
+        "user_id": "test-user"
+      },
+      {
+        "role": "assistant",
+        "content": "🔍 **Search Results for: Hello from Node.js test**\n\n📄 **Search Results:**\n🔍 **Professional Analysis: hello from node.js test**\n\n💡 **Executive Summary:**\nTo test Node.js, create a simple \"Hello World\" server by running `node server.js` after saving the code in a `server.js` file. Node.js uses the `http` module for this. This basic example demonstrates Node.js's asynchronous capabilities.\n\n📊 **Key Information Sources:**\n\n🔗 **Additional Resources:**\n1. **plesk/node-hello-world: A simple app to test Node.js support. - GitHub**\n   📝 A simple app to test Node.js support. Contribute to plesk/node-hello-world development by creating an account on GitHub.\n   🔗 **[Visit Source](https://github.com/plesk/node-hello-world)**\n\n2. **Node.js tutorial in Visual Studio Code**\n   📝 Running Hello World. It's simple to run app.js with Node.js. From a terminal, just type: node app.js. Copy. You should see \"Hello World\" output to the...\n   🔗 **[Visit Source](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial)**\n\n3. **Node.js Get Started - W3Schools**\n   📝 Once you have inst\n\n... (results truncated due to length)\n\n💡 *Note: This is a direct summary of search results. For enhanced analysis, please try again later when API quota resets.*",
+        "timestamp": 1754101019.3471081,
+        "user_id": "test-user"
+      }
+    ],
+    "created_at": 1754100975.62706,
+    "last_updated": 1754101019.347117
   }
 }
